@@ -16,7 +16,7 @@
 
 Outflow is an AI-powered financial assistant and personal expense tracker. It combines low-latency open-source LLMs (`qwen/qwen3.8-27b` via Groq), Whisper voice transcription, and strict Pydantic schema validation with a robust PostgreSQL and Flask backend.
 
-**[🌐 View Live Demo]https://github.com/vandana108/smart-expense-tracker**
+**[🌐 View Live Demo]https:(https://outflow.onrender.com)**
 
 > [!NOTE]
 > **Live Demo Availability:** The application is currently hosted on **Render** backed by a **Neon PostgreSQL** database. Because Render spins down free-tier instances after periods of inactivity, the **initial page load may take ~30–50 seconds to cold-start**. Once awake, subsequent requests run with normal low latency. *(The application was previously hosted on Microsoft Azure App Service & ACR, and was migrated to Render to maintain zero ongoing cloud costs).*
