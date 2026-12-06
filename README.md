@@ -12,7 +12,7 @@
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Render](https://img.shields.io/badge/Render-Live_Demo-46E3B7?style=flat-square&logo=render&logoColor=white)](https://outflow.onrender.com/)
 [![Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white)](https://azure.microsoft.com/)
-[![CI](https://github.com/theravirai/outflow/actions/workflows/ci-cd.yml/badge.svg?style=flat-square)](https://github.com/theravirai/outflow/actions/workflows/ci-cd.yml)
+[![CI](https://github.com/vandana108/smart-expense-tracker/actions/workflows/ci-cd.yml/badge.svg?style=flat-square)](https://github.com/vandana108/smart-expense-tracker/actions/workflows/ci-cd.yml)
 
 Outflow is an AI-powered financial assistant and personal expense tracker. It combines low-latency open-source LLMs (`qwen/qwen3.8-27b` via Groq), Whisper voice transcription, and strict Pydantic schema validation with a robust PostgreSQL and Flask backend.
 
@@ -132,8 +132,8 @@ outflow/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/theravirai/outflow.git
-cd outflow
+git clone https://github.com/vandana108/smart-expense-tracker.git
+cd smart-expense-tracker
 ```
 
 ### 2. Environment Setup

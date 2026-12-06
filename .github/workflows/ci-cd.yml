@@ -73,7 +73,7 @@ jobs:
       - name: Log in to Azure Container Registry
         uses: azure/docker-login@v1
         with:
-          login-server: ravirai.azurecr.io
+          login-server: vandana108.azurecr.io
           username: ${{ secrets.ACR_USERNAME }}
           password: ${{ secrets.ACR_PASSWORD }}
 
@@ -84,9 +84,9 @@ jobs:
         # If the latest code breaks production, you can instantly rollback by opening the 
         # Azure Portal and changing your Web App's container tag to the previous github.sha!
         run: |
-          docker build -t ravirai.azurecr.io/outflow:latest -t ravirai.azurecr.io/outflow:${{ github.sha }} .
-          docker push ravirai.azurecr.io/outflow:latest
-          docker push ravirai.azurecr.io/outflow:${{ github.sha }}
+          docker build -t vandana108.azurecr.io/outflow:latest -t vandana108.azurecr.io/outflow:${{ github.sha }} .
+          docker push vandana108.azurecr.io/outflow:latest
+          docker push vandana108.azurecr.io/outflow:${{ github.sha }}
 
       - name: Deploy to Azure Web App
         # This step uses the secure publish profile to ping the Web App and force it
@@ -95,4 +95,4 @@ jobs:
         with:
           app-name: 'outflow-v2'
           publish-profile: ${{ secrets.AZURE_WEBAPP_PUBLISH_PROFILE }}
-          images: 'ravirai.azurecr.io/outflow:latest'
+          images: 'vandana108.azurecr.io/outflow:latest'
